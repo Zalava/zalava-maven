@@ -27,3 +27,7 @@ This version adds managed-service network isolation capabilities.
 Module API and contract kit `0.1.0-alpha.9` are built from Zalava commit
 [`f02b86d341cc841f4f596457ab040ebc865a27e6`](https://github.com/Zalava/zalava/commit/f02b86d341cc841f4f596457ab040ebc865a27e6).
 This version adds scoped access to the approved managed OCR worker.
+
+Module API and contract kit `0.1.0-alpha.10` are built from Zalava commit
+[`fdda0cfb4981171dcfec9a730c9091415b732a63`](https://github.com/Zalava/zalava/commit/fdda0cfb4981171dcfec9a730c9091415b732a63).
+This version adds bounded, optional provider tool-usage guidance (`ZalavaProvider.usageGuidance()`).
