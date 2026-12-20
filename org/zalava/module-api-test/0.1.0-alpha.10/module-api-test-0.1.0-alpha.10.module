@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.zalava",
+    "module": "module-api-test",
+    "version": "0.1.0-alpha.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.zalava",
+          "module": "module-api",
+          "version": {
+            "requires": "0.1.0-alpha.10"
+          }
+        },
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter",
+          "version": {
+            "requires": "6.1.3"
+          }
+        },
+        {
+          "group": "org.assertj",
+          "module": "assertj-core",
+          "version": {
+            "requires": "3.27.7"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "module-api-test-0.1.0-alpha.10.jar",
+          "url": "module-api-test-0.1.0-alpha.10.jar",
+          "size": 29598,
+          "sha512": "f6ced3b5843c5d62c8336e1a4ffff78afd90a92bea4e1696252e120cd889beecb3e6ef9d52c26fcab21820a5833371933508d9ae8b290be4f3620c62fb9ae400",
+          "sha256": "2e67043496499d88afc6d5dce3465d8e1105a6b46b967d7573999fc5378872a7",
+          "sha1": "561fbba9c5a1ff58a061d992e28456ab96daea44",
+          "md5": "765d136e09da6de79fc68ce0eaf5079d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.zalava",
+          "module": "module-api",
+          "version": {
+            "requires": "0.1.0-alpha.10"
+          }
+        },
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter",
+          "version": {
+            "requires": "6.1.3"
+          }
+        },
+        {
+          "group": "org.assertj",
+          "module": "assertj-core",
+          "version": {
+            "requires": "3.27.7"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "module-api-test-0.1.0-alpha.10.jar",
+          "url": "module-api-test-0.1.0-alpha.10.jar",
+          "size": 29598,
+          "sha512": "f6ced3b5843c5d62c8336e1a4ffff78afd90a92bea4e1696252e120cd889beecb3e6ef9d52c26fcab21820a5833371933508d9ae8b290be4f3620c62fb9ae400",
+          "sha256": "2e67043496499d88afc6d5dce3465d8e1105a6b46b967d7573999fc5378872a7",
+          "sha1": "561fbba9c5a1ff58a061d992e28456ab96daea44",
+          "md5": "765d136e09da6de79fc68ce0eaf5079d"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "module-api-test-0.1.0-alpha.10-javadoc.jar",
+          "url": "module-api-test-0.1.0-alpha.10-javadoc.jar",
+          "size": 4160175,
+          "sha512": "1d743e97882b2b613f584636485f3c9c8a04a960ab9b28dc9571c1a15ebfed63536e4a639c4a42bb193f05cfbb1b682dfc8fac8770f9ac85389284cfe12fb464",
+          "sha256": "53e79d4b7117844c085aae9c69d76789132a31cdf839c80ca1f891f39770403e",
+          "sha1": "0b00802b2a47ecaee80b473e93005639db6ac670",
+          "md5": "8745d7c8bbeb5d3603ad3b9cb9ca2d8a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "module-api-test-0.1.0-alpha.10-sources.jar",
+          "url": "module-api-test-0.1.0-alpha.10-sources.jar",
+          "size": 11998,
+          "sha512": "729c923ec28a287ae5bb6e66f51f43c10d8460cc77585d8d2932cbc685281857ce13852084062ce111975e2db89787e056db7b7808ae148e4fb7842df362aa08",
+          "sha256": "9f43695fa61eb89bc6e4d8c22bf03e0f6ac63dc988632129e85a255091a010e0",
+          "sha1": "6c65cb2a4388759f1318258448968025ef092086",
+          "md5": "58a7aa965fd27fa05a68327ba2ac588f"
+        }
+      ]
+    }
+  ]
+}
